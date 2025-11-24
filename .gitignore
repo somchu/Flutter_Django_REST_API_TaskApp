@@ -1,0 +1,23 @@
+# Python
+*.py[cod]
+__pycache__/
+venv/
+*.so
+*.egg-info/
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# Tailwind/Node
+node_modules/
+*.css.map
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
